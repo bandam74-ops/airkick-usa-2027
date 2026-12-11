@@ -15,7 +15,7 @@ window.AK_DEFAULTS = {
     name: "박동영",
     nameEn: "",
     role: "GENERAL DIRECTOR",
-    photo: "",
+    photo: "assets/legends/leader.jpg",
     details: [
       "백석대학교 태권도전공 교수",
       "국가대표 태권도시범공연단 부감독",
