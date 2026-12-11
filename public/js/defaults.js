@@ -27,13 +27,13 @@ window.AK_DEFAULTS = {
   },
 
   legends: [
-    { name: "이찬민", nameEn: "", tagline: "젊은 태권도 세대가 주목하는 태권도 스타", details: [], bio: "", photo: "" },
-    { name: "이석", nameEn: "", tagline: "에어킥 자유품새선수단 감독", details: [], bio: "", photo: "" },
-    { name: "허찬회", nameEn: "", tagline: "에어킥 태권도시범단 감독", details: [], bio: "", photo: "" },
-    { name: "김준우", nameEn: "", tagline: "아이돌 출신의 특별한 퍼포먼스 멤버", details: [], bio: "", photo: "" },
-    { name: "정수진", nameEn: "", tagline: "전 자유품새 국가대표\n현 한국체육대학교 시범단", details: [], bio: "", photo: "" },
-    { name: "박경민", nameEn: "", tagline: "백석대학교 자유품새선수단 주장", details: [], bio: "", photo: "" },
-    { name: "박선민", nameEn: "", tagline: "에어킥 마스코트", details: [], bio: "", photo: "" }
+    { name: "이찬민", nameEn: "", tagline: "젊은 태권도 세대가 주목하는 태권도 스타", details: [], bio: "", photo: "assets/legends/legend-1.jpg" },
+    { name: "이석", nameEn: "", tagline: "에어킥 자유품새선수단 감독", details: [], bio: "", photo: "assets/legends/legend-2.jpg" },
+    { name: "허찬회", nameEn: "", tagline: "에어킥 태권도시범단 감독", details: [], bio: "", photo: "assets/legends/legend-3.jpg" },
+    { name: "김준우", nameEn: "", tagline: "아이돌 출신의 특별한 퍼포먼스 멤버", details: [], bio: "", photo: "assets/legends/legend-4.jpg" },
+    { name: "정수진", nameEn: "", tagline: "전 자유품새 국가대표\n현 한국체육대학교 시범단", details: [], bio: "", photo: "assets/legends/legend-5.jpg" },
+    { name: "박경민", nameEn: "", tagline: "백석대학교 자유품새선수단 주장", details: [], bio: "", photo: "assets/legends/legend-6.jpg" },
+    { name: "박선민", nameEn: "", tagline: "에어킥 마스코트", details: [], bio: "", photo: "assets/legends/legend-7.jpg" }
   ],
 
   schedule: [
