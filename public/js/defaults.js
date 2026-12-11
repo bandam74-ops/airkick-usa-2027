@@ -37,13 +37,13 @@ window.AK_DEFAULTS = {
   ],
 
   schedule: [
-    { date: "02.03", day: "WED", tag: "DEPARTURE", title: "대한민국 출국 및 미국 피닉스 방문", desc: "", highlight: false, image: "" },
-    { date: "02.04", day: "THU", tag: "PREPARATION", title: "현지 일정 및 공연 준비 예정", desc: "", highlight: false, image: "" },
-    { date: "02.05", day: "FRI", tag: "THE GRAND PERFORMANCE", title: "대형 무대 태권도 공연", desc: "대한민국 태권도의 주요 지도자 및 선수들이 함께하는 대형 무대 태권도 공연.\n태권도의 기술과 예술, 역동적인 퍼포먼스를 통해 미국 관객들에게 대한민국 태권도의 매력을 전달합니다.", highlight: true, image: "assets/venues/theater-stage.jpg", place: "700석 규모 공연장 · Gilbert, AZ" },
-    { date: "02.06", day: "SAT", tag: "GLOBAL SEMINAR DAY 1", title: "에어킥 프로그램 체험 교육", desc: "미국 전역의 태권도 지도자와 수련생을 대상으로 에어킥 프로그램 체험 교육을 실시합니다.", highlight: true, image: "assets/venues/arena-main.jpg", place: "2,000명 수용 체육관 · Chandler, AZ" },
-    { date: "02.07", day: "SUN", tag: "GLOBAL SEMINAR DAY 2", title: "글로벌 교육 교류", desc: "에어킥 교육 프로그램 체험 및 글로벌 교육 교류.", highlight: true, image: "assets/venues/arena-court.jpg", place: "2,000명 수용 체육관 · Chandler, AZ" },
-    { date: "02.08", day: "MON", tag: "FINAL DAY", title: "세부 일정 추후 안내", desc: "", highlight: false, image: "" },
-    { date: "02.09", day: "TUE", tag: "RETURN TO KOREA", title: "대한민국 귀국", desc: "", highlight: false, image: "" }
+    { date: "02.03", day: "WED", tag: "DEPARTURE & ARRIVAL", title: "대한민국 출국 · 미국 피닉스 도착", desc: "", highlight: false, image: "" },
+    { date: "02.04", day: "THU", tag: "SIGHTSEEING & CONDITIONING", title: "현지 관광 및 컨디셔닝", desc: "", highlight: false, image: "" },
+    { date: "02.05", day: "FRI", tag: "THE GRAND PERFORMANCE", title: "훈련 및 대형 무대 시범공연", desc: "대한민국 태권도의 주요 지도자 및 선수들이 함께하는 대형 무대 태권도 공연.\n태권도의 기술과 예술, 역동적인 퍼포먼스를 통해 미국 관객들에게 대한민국 태권도의 매력을 전달합니다.", highlight: true, image: "assets/venues/theater-stage.jpg", place: "700석 규모 공연장 · Gilbert, AZ" },
+    { date: "02.06", day: "SAT", tag: "AIRKICK TRAINING SHOW", title: "에어킥 트레이닝 쇼", desc: "미국 태권도 지도자와 수련생들에게 에어킥만의 트레이닝 프로그램을 선보이고 함께 체험하는 트레이닝 쇼.", highlight: true, image: "assets/venues/arena-main.jpg", place: "2,000명 수용 체육관 · Chandler, AZ" },
+    { date: "02.07", day: "SUN", tag: "AIRKICK SUMMIT", title: "에어킥 서밋", desc: "에어킥 교육 프로그램을 중심으로 미국 태권도 지도자들과 함께하는 글로벌 교육 교류의 장.", highlight: true, image: "assets/venues/arena-court.jpg", place: "2,000명 수용 체육관 · Chandler, AZ" },
+    { date: "02.08", day: "MON", tag: "PHOENIX TOUR & DEPARTURE", title: "피닉스 지역 방문 및 출국", desc: "", highlight: false, image: "" },
+    { date: "02.09", day: "TUE", tag: "ARRIVAL IN KOREA", title: "대한민국 도착", desc: "", highlight: false, image: "" }
   ],
 
   scholarship: {
@@ -81,10 +81,10 @@ window.AK_DEFAULTS = {
       image: "assets/venues/theater-stage.jpg", credit: "Photo · Facilitron", link: "https://facilities.facilitron.com/5e66b3f99809ae007976687b"
     },
     {
-      tag: "THE GLOBAL SEMINAR", title: "SEMINAR ARENA", nameKo: "교육장 · 체육관", city: "CHANDLER, ARIZONA",
+      tag: "TRAINING SHOW & SUMMIT", title: "SUMMIT ARENA", nameKo: "교육장 · 체육관", city: "CHANDLER, ARIZONA",
       capacity: "2,000", unit: "CAPACITY", capacityKo: "2,000명 수용 체육관",
-      dates: "02.06 SAT — 02.07 SUN · GLOBAL SEMINAR",
-      desc: "농구 풀코트 3면 규모의 대형 체육관에서 미국 전역의 태권도 지도자와 수련생이 함께하는 에어킥 프로그램 체험 교육과 글로벌 교육 교류가 진행됩니다.",
+      dates: "02.06 SAT TRAINING SHOW — 02.07 SUN SUMMIT",
+      desc: "농구 풀코트 3면 규모의 대형 체육관에서 미국 태권도 지도자와 수련생이 함께하는 에어킥 트레이닝 쇼와 에어킥 서밋이 진행됩니다.",
       features: ["풀코트 3면 규모 메인 체육관", "무대 · 포디움", "음향 시스템 · 마이크", "프로젝터 · 스크린", "냉난방 · 주차 공간"],
       image: "assets/venues/arena-main.jpg", credit: "Photo · Facilitron", link: "https://facilities.facilitron.com/5add3d9a53d2100033d3e862"
     }
