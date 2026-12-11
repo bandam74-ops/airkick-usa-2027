@@ -34,7 +34,7 @@ window.AK_DEFAULTS = {
         "2026 US오픈 남자 17세 이상 자유품새 개인전 2위",
         "2021 아메리카 갓 텔런트 골든부저"
       ], bio: "", photo: "assets/legends/legend-1.jpg" },
-    { name: "이석", nameEn: "", tagline: "에어킥 자유품새선수단 감독", details: [
+    { name: "이석", nameEn: "", tagline: "에어킥 총감독", details: [
         "에어킥태권도 총감독",
         "대한태권도협회 최연소 강사",
         "국기원대표시범단",
