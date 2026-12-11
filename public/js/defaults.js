@@ -27,13 +27,55 @@ window.AK_DEFAULTS = {
   },
 
   legends: [
-    { name: "이찬민", nameEn: "", tagline: "젊은 태권도 세대가 주목하는 태권도 스타", details: [], bio: "", photo: "assets/legends/legend-1.jpg" },
-    { name: "이석", nameEn: "", tagline: "에어킥 자유품새선수단 감독", details: [], bio: "", photo: "assets/legends/legend-2.jpg" },
-    { name: "허찬회", nameEn: "", tagline: "에어킥 태권도시범단 감독", details: [], bio: "", photo: "assets/legends/legend-3.jpg" },
-    { name: "김준우", nameEn: "", tagline: "아이돌 출신의 특별한 퍼포먼스 멤버", details: [], bio: "", photo: "assets/legends/legend-4.jpg" },
-    { name: "정수진", nameEn: "", tagline: "전 자유품새 국가대표\n현 한국체육대학교 시범단", details: [], bio: "", photo: "assets/legends/legend-5.jpg" },
-    { name: "박경민", nameEn: "", tagline: "백석대학교 자유품새선수단 주장", details: [], bio: "", photo: "assets/legends/legend-6.jpg" },
-    { name: "박선민", nameEn: "", tagline: "에어킥 마스코트", details: [], bio: "", photo: "assets/legends/legend-7.jpg" }
+    { name: "이찬민", nameEn: "", tagline: "젊은 태권도 세대가 주목하는 태권도 스타", details: [
+        "2026 세계태권도연맹시범단 코치",
+        "2026 백석대학교 자유품새단 특임코치",
+        "2026 국기원 세계태권도한마당 홍보대사",
+        "2026 US오픈 남자 17세 이상 자유품새 개인전 2위",
+        "2021 아메리카 갓 텔런트 골든부저"
+      ], bio: "", photo: "assets/legends/legend-1.jpg" },
+    { name: "이석", nameEn: "", tagline: "에어킥 자유품새선수단 감독", details: [
+        "에어킥태권도 총감독",
+        "대한태권도협회 최연소 강사",
+        "국기원대표시범단",
+        "한국청소년위원회 태권도 세계화 표창"
+      ], bio: "", photo: "assets/legends/legend-2.jpg" },
+    { name: "허찬회", nameEn: "", tagline: "에어킥 태권도시범단 감독", details: [
+        "에어킥 태권도 시범단 감독",
+        "대한태권도협회 국가대표 시범단 단원",
+        "MSc. The University of Edinburgh",
+        "백석대학교 태권도 시범단 훈련부장",
+        "UAE 군사훈련협력단 해외 파병",
+        "MBN ‘위대한 쇼 태권’ 출연"
+      ], bio: "", photo: "assets/legends/legend-3.jpg" },
+    { name: "김준우", nameEn: "", tagline: "아이돌 출신의 특별한 퍼포먼스 멤버", details: [
+        "2023 세계태권도연맹시범단 단원",
+        "2026 백석대학교 자유품새단 초대 훈련부장",
+        "2026 한국대학태권도연맹 회장기 자유품새 1위",
+        "JTBC 아이돌 서바이벌 ‘PROJECT 7’ 출연",
+        "활동명 DOHA 음반 활동"
+      ], bio: "", photo: "assets/legends/legend-4.jpg" },
+    { name: "정수진", nameEn: "", tagline: "전 자유품새 국가대표\n현 한국체육대학교 시범단", details: [
+        "2022 고양시 세계선수권대회 자유품새 단체전 1위",
+        "2024 충청남도 대표선발전 1위",
+        "2024 제105회 전국체전 자유품새 개인전 3위",
+        "2024 여성가족부 장관기 자유품새 대학일반부 1위",
+        "2024 한국체육대학교 가온품새단 및 시범단 단원"
+      ], bio: "", photo: "assets/legends/legend-5.jpg" },
+    { name: "박경민", nameEn: "", tagline: "백석대학교 자유품새선수단 주장", details: [
+        "2025~2026 KTA 국가대표 시범단",
+        "2026 대학태권도연맹 회장기 자유품새 단체전 1위",
+        "2024 웰빙 태권체조 1위",
+        "2023~2024 충청남도 대표 시범단",
+        "2022 경희대학교 총장기 자유품새 2위"
+      ], bio: "", photo: "assets/legends/legend-6.jpg" },
+    { name: "박선민", nameEn: "", tagline: "에어킥 마스코트", details: [
+        "MLB 이벤트 광고 모델",
+        "2025~2026 충청남도 대표 시범단",
+        "국가대표 선발전 최연소 3회 연속 출전",
+        "세계 태권도 한마당 태권체조 2위",
+        "백석대학교 총장기 자유품새 개인전 1위"
+      ], bio: "", photo: "assets/legends/legend-7.jpg" }
   ],
 
   schedule: [
