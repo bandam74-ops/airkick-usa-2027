@@ -158,7 +158,7 @@
     row.appendChild(h("li", { class: "sp-step sp-final rv", style: "--d:" + steps.length * 0.15 + "s" },
       h("div", { class: "sp-no", text: "★" }),
       h("div", { class: "sp-en", text: "THE NEXT 3 STARS" }),
-      h("div", { class: "sp-name", text: "장학생 3명 선발" }),
+      h("div", { class: "sp-name", text: "우수선수 3명 선발" }),
       h("p", { class: "sp-desc", text: "미국 피닉스 무대를 함께 경험할 세 명의 주인공" })));
     box.appendChild(row);
     if (sch.stepsNote) box.appendChild(h("p", { class: "sp-note rv", text: sch.stepsNote }));
@@ -190,6 +190,7 @@
     (sch.notices || []).forEach(function (n) {
       rows.appendChild(h("div", { class: "sch-row" }, h("dt", { text: n.label }), h("dd", { text: n.value || "추후 공개 예정" })));
     });
+    rows.classList.toggle("odd", (sch.notices || []).length % 2 === 1);
     var an = $("#schAnnounce");
     an.textContent = sch.announcement || ""; an.hidden = !sch.announcement;
   }
@@ -216,6 +217,7 @@
         h("div", { class: "venue-media" },
           photoSlot(v.image, "", v.title),
           h("div", { class: "venue-shade" }),
+          v.credit && v.image ? h("span", { class: "venue-credit", text: v.credit }) : null,
           h("div", { class: "venue-cap" },
             h("div", { class: "venue-num gold-text", text: v.capacity || "" }),
             h("div", { class: "venue-unit", text: v.unit || "" }))),
@@ -344,7 +346,7 @@
     return u;
   }
   var SHARE_TITLE = "2027 AIRKICK USA T.K.D DEMO SUMMIT";
-  var SHARE_DESC = "대한민국을 넘어 세계로, 에어킥의 새로운 역사가 시작됩니다. 2027.02.02 — 02.09 PHOENIX, ARIZONA, USA";
+  var SHARE_DESC = "대한민국을 넘어 세계로, 에어킥의 새로운 역사가 시작됩니다. 2027.02.03 — 02.09 PHOENIX, ARIZONA, USA";
 
   function copyLink() {
     var url = shareUrl();

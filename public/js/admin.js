@@ -134,7 +134,7 @@
     ["schedule", "일정"],
     ["venues", "공연장 · 교육장"],
     ["moments", "에어킥 발자취 사진"],
-    ["stars", "장학생 · 공지"],
+    ["stars", "우수선수 · 공지"],
     ["gallery", "현지 사진 · 영상"]
   ];
 
@@ -303,10 +303,10 @@
   function viewStars() {
     var sch = state.scholarship;
     var out = [
-      h("h2", { text: "THE NEXT 3 STARS · 장학생 선발" }),
+      h("h2", { text: "THE NEXT 3 STARS · 우수선수 선발" }),
       h("div", { class: "notice warn", text: "미성년 수련생의 사진·이름은 보호자 동의를 받은 경우에만 공개할 수 있습니다. ‘보호자 동의 확인’과 ‘홈페이지 공개’가 모두 체크되어야 홈페이지에 표시되며, 그 전까지 입력한 정보는 관리자만 볼 수 있는 별도 저장소에 보관됩니다." }),
       h("div", { class: "card" },
-        h("div", { class: "card-head" }, h("span", { class: "ttl", text: "장학생 선발 공지" })),
+        h("div", { class: "card-head" }, h("span", { class: "ttl", text: "우수선수 선발 공지" })),
         field("진행 상태 (배지로 표시)", text(sch, "status", { placeholder: "예: 선발 계획 단계 / 선발 진행 중 / 선발 완료" })),
         h("div", { class: "field" }, h("span", { class: "lbl", text: "공지 항목" }),
           sch.notices.map(function (n, i) {
@@ -318,7 +318,7 @@
       h("div", { class: "card" },
         h("div", { class: "card-head" }, h("span", { class: "ttl", text: "선발 과정 안내 (SELECTION PROCESS)" })),
         field("제목", text(sch, "stepsTitle", { placeholder: "예: 1년의 노력으로 증명하는 세 개의 자리" })),
-        h("div", { class: "field" }, h("span", { class: "lbl", text: "선발 단계 (마지막 ‘장학생 3명 선발’ 카드는 자동으로 붙습니다)" }),
+        h("div", { class: "field" }, h("span", { class: "lbl", text: "선발 단계 (마지막 ‘우수선수 3명 선발’ 카드는 자동으로 붙습니다)" }),
           (sch.steps = sch.steps || []).map(function (s, i) {
             return h("div", { style: "border:1px solid rgba(255,255,255,.08);padding:12px;margin-bottom:10px" },
               h("div", { class: "grid2", style: "grid-template-columns:1fr 1fr auto;align-items:center;gap:8px;margin-bottom:8px" },

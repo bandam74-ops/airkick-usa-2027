@@ -2,7 +2,7 @@
    확인되지 않은 경력·수상 실적은 넣지 않습니다. */
 window.AK_DEFAULTS = {
   settings: {
-    departureAt: "2027-02-02T00:00:00+09:00",
+    departureAt: "2027-02-03T00:00:00+09:00",
     returnAt: "2027-02-09T23:59:00+09:00",
     logoUrl: "",
     heroImage: "assets/photos/hero-starfield.jpg",
@@ -28,20 +28,20 @@ window.AK_DEFAULTS = {
 
   legends: [
     { name: "이찬민", nameEn: "", tagline: "젊은 태권도 세대가 주목하는 태권도 스타", details: [], bio: "", photo: "" },
-    { name: "김준우", nameEn: "", tagline: "아이돌 출신의 특별한 퍼포먼스 멤버", details: [], bio: "", photo: "" },
     { name: "이석", nameEn: "", tagline: "에어킥 자유품새선수단 감독", details: [], bio: "", photo: "" },
     { name: "허찬회", nameEn: "", tagline: "에어킥 태권도시범단 감독", details: [], bio: "", photo: "" },
+    { name: "김준우", nameEn: "", tagline: "아이돌 출신의 특별한 퍼포먼스 멤버", details: [], bio: "", photo: "" },
     { name: "정수진", nameEn: "", tagline: "전 자유품새 국가대표\n현 한국체육대학교 시범단", details: [], bio: "", photo: "" },
     { name: "박경민", nameEn: "", tagline: "백석대학교 자유품새선수단 주장", details: [], bio: "", photo: "" },
     { name: "박선민", nameEn: "", tagline: "에어킥 마스코트", details: [], bio: "", photo: "" }
   ],
 
   schedule: [
-    { date: "02.02", day: "TUE", tag: "DEPARTURE", title: "대한민국 출국 및 미국 피닉스 방문", desc: "", highlight: false, image: "" },
-    { date: "02.03 — 02.04", day: "WED — THU", tag: "PREPARATION", title: "현지 일정 및 공연 준비 예정", desc: "", highlight: false, image: "" },
-    { date: "02.05", day: "FRI", tag: "THE GRAND PERFORMANCE", title: "대형 무대 태권도 공연", desc: "대한민국 태권도의 주요 지도자 및 선수들이 함께하는 대형 무대 태권도 공연.\n태권도의 기술과 예술, 역동적인 퍼포먼스를 통해 미국 관객들에게 대한민국 태권도의 매력을 전달합니다.", highlight: true, image: "", place: "700석 규모 공연장 · Gilbert, AZ" },
-    { date: "02.06", day: "SAT", tag: "GLOBAL SEMINAR DAY 1", title: "에어킥 프로그램 체험 교육", desc: "미국 전역의 태권도 지도자와 수련생을 대상으로 에어킥 프로그램 체험 교육을 실시합니다.", highlight: true, image: "", place: "2,000명 수용 체육관 · Chandler, AZ" },
-    { date: "02.07", day: "SUN", tag: "GLOBAL SEMINAR DAY 2", title: "글로벌 교육 교류", desc: "에어킥 교육 프로그램 체험 및 글로벌 교육 교류.", highlight: true, image: "", place: "2,000명 수용 체육관 · Chandler, AZ" },
+    { date: "02.03", day: "WED", tag: "DEPARTURE", title: "대한민국 출국 및 미국 피닉스 방문", desc: "", highlight: false, image: "" },
+    { date: "02.04", day: "THU", tag: "PREPARATION", title: "현지 일정 및 공연 준비 예정", desc: "", highlight: false, image: "" },
+    { date: "02.05", day: "FRI", tag: "THE GRAND PERFORMANCE", title: "대형 무대 태권도 공연", desc: "대한민국 태권도의 주요 지도자 및 선수들이 함께하는 대형 무대 태권도 공연.\n태권도의 기술과 예술, 역동적인 퍼포먼스를 통해 미국 관객들에게 대한민국 태권도의 매력을 전달합니다.", highlight: true, image: "assets/venues/theater-stage.jpg", place: "700석 규모 공연장 · Gilbert, AZ" },
+    { date: "02.06", day: "SAT", tag: "GLOBAL SEMINAR DAY 1", title: "에어킥 프로그램 체험 교육", desc: "미국 전역의 태권도 지도자와 수련생을 대상으로 에어킥 프로그램 체험 교육을 실시합니다.", highlight: true, image: "assets/venues/arena-main.jpg", place: "2,000명 수용 체육관 · Chandler, AZ" },
+    { date: "02.07", day: "SUN", tag: "GLOBAL SEMINAR DAY 2", title: "글로벌 교육 교류", desc: "에어킥 교육 프로그램 체험 및 글로벌 교육 교류.", highlight: true, image: "assets/venues/arena-court.jpg", place: "2,000명 수용 체육관 · Chandler, AZ" },
     { date: "02.08", day: "MON", tag: "FINAL DAY", title: "세부 일정 추후 안내", desc: "", highlight: false, image: "" },
     { date: "02.09", day: "TUE", tag: "RETURN TO KOREA", title: "대한민국 귀국", desc: "", highlight: false, image: "" }
   ],
@@ -51,12 +51,11 @@ window.AK_DEFAULTS = {
     notices: [
       { label: "선발 방법", value: "1년간의 활동 · 지도진 추천 · 인터뷰" },
       { label: "선발 기준", value: "추후 공개 예정" },
-      { label: "선발 일정", value: "추후 공개 예정" },
-      { label: "장학지원 범위", value: "추후 공개 예정" }
+      { label: "선발 일정", value: "추후 공개 예정" }
     ],
     announcement: "",
     stepsTitle: "1년의 노력으로 증명하는 세 개의 자리",
-    stepsNote: "장학생 3명은 1년 동안의 활동, 지도진 추천, 인터뷰를 거쳐 선발될 예정입니다.",
+    stepsNote: "우수선수 3명은 1년 동안의 활동, 지도진 추천, 인터뷰를 거쳐 선발될 예정입니다.",
     steps: [
       { title: "1년간의 활동", en: "ONE YEAR JOURNEY", desc: "1년 동안의 수련과 활동 과정에서 보여 준 성실함과 꾸준함" },
       { title: "지도진 추천", en: "COACHES' RECOMMENDATION", desc: "곁에서 함께해 온 에어킥 지도진의 추천" },
@@ -79,7 +78,7 @@ window.AK_DEFAULTS = {
       dates: "02.05 FRI · THE GRAND PERFORMANCE",
       desc: "전용 무대와 공연 조명·음향 설비를 갖춘 700석 규모의 공연장에서 대한민국 태권도의 기술과 예술, 역동적인 퍼포먼스를 선보입니다.",
       features: ["상설 공연 무대 (약 13m × 6.4m)", "공연 조명 콘솔 · 무대 조명", "무선 마이크 · 메인 PA 음향", "프로젝터 · 스크린", "냉난방 · 장애인 접근 가능"],
-      image: "", link: "https://facilities.facilitron.com/5e66b3f99809ae007976687b"
+      image: "assets/venues/theater-stage.jpg", credit: "Photo · Facilitron", link: "https://facilities.facilitron.com/5e66b3f99809ae007976687b"
     },
     {
       tag: "THE GLOBAL SEMINAR", title: "SEMINAR ARENA", nameKo: "교육장 · 체육관", city: "CHANDLER, ARIZONA",
@@ -87,7 +86,7 @@ window.AK_DEFAULTS = {
       dates: "02.06 SAT — 02.07 SUN · GLOBAL SEMINAR",
       desc: "농구 풀코트 3면 규모의 대형 체육관에서 미국 전역의 태권도 지도자와 수련생이 함께하는 에어킥 프로그램 체험 교육과 글로벌 교육 교류가 진행됩니다.",
       features: ["풀코트 3면 규모 메인 체육관", "무대 · 포디움", "음향 시스템 · 마이크", "프로젝터 · 스크린", "냉난방 · 주차 공간"],
-      image: "", link: "https://facilities.facilitron.com/5add3d9a53d2100033d3e862"
+      image: "assets/venues/arena-main.jpg", credit: "Photo · Facilitron", link: "https://facilities.facilitron.com/5add3d9a53d2100033d3e862"
     }
   ],
 

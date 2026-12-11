@@ -70,7 +70,7 @@
     });
   }
 
-  /* ---------- 관리자용 (미공개 장학생 정보 포함) ---------- */
+  /* ---------- 관리자용 (미공개 우수선수 정보 포함) ---------- */
   function loadAdmin() {
     var pubP, privP;
     if (DEMO) {
@@ -89,7 +89,7 @@
     });
   }
 
-  /* 미공개 장학생 정보는 공개 문서에 절대 포함하지 않음 */
+  /* 미공개 우수선수 정보는 공개 문서에 절대 포함하지 않음 */
   function splitForSave(content) {
     var data = clone(content);
     var privStars = data.stars;
@@ -166,7 +166,7 @@
     });
   }
 
-  /* folder: "uploads/..." (공개) 또는 "private/..." (미공개 장학생) */
+  /* folder: "uploads/..." (공개) 또는 "private/..." (미공개 우수선수) */
   function upload(file, folder, onProgress) {
     var isVideo = /^video\//.test(file.type);
     var isImage = /^image\//.test(file.type);
