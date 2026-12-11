@@ -1,0 +1,27 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isAdmin() {
+      return request.auth != null
+        && firestore.exists(/databases/(default)/documents/admins/$(request.auth.uid));
+    }
+    function validMedia(maxMB) {
+      return request.resource.size < maxMB * 1024 * 1024
+        && (request.resource.contentType.matches('image/.*')
+            || request.resource.contentType.matches('video/.*'));
+    }
+
+    // 홈페이지 공개 이미지·영상
+    match /uploads/{allPaths=**} {
+      allow read: if true;
+      allow create, update: if isAdmin() && validMedia(300);
+      allow delete: if isAdmin();
+    }
+
+    // 미공개 장학생 사진: 관리자만 업로드/조회
+    match /private/{allPaths=**} {
+      allow read, delete: if isAdmin();
+      allow create, update: if isAdmin() && validMedia(20);
+    }
+  }
+}

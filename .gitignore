@@ -1,0 +1,8 @@
+.firebase/
+.firebaserc
+node_modules/
+*.log
+.DS_Store
+
+# 배치 전 수련생 사진 (보호자 동의 확인 전 공개 저장소에 올리지 않음)
+public/assets/members/
