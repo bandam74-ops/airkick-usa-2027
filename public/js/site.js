@@ -465,17 +465,24 @@
     renderGallery(c.gallery || []);
     observeReveals();
   }
-  /* ---------- PERFORMANCE 카드 → 공연 소개 영상 ---------- */
+  /* ---------- PROJECT 카드(PERFORMANCE · EDUCATION) → 소개 영상 ---------- */
   (function () {
-    var card = $("#pillarPerformance"), box = $("#videoBox");
-    if (!card || !box) return;
-    var v = box.querySelector("video"), msg = box.querySelector(".vbox-msg"), src = card.getAttribute("data-video");
-    msg.querySelector("a").href = src;
-    function showMsg() { msg.hidden = false; }
+    var box = $("#videoBox"), cards = document.querySelectorAll(".pillar-video[data-video]");
+    if (!box || !cards.length) return;
+    var v = box.querySelector("video"), msg = box.querySelector(".vbox-msg"), current = null;
+    function showMsg() { if (v.getAttribute("src")) msg.hidden = false; }
     v.addEventListener("error", showMsg);
     v.addEventListener("loadeddata", function () { if (!v.videoWidth) showMsg(); });
-    function open() {
-      if (!v.getAttribute("src")) v.src = src;
+    function open(card) {
+      var src = card.getAttribute("data-video");
+      current = card;
+      msg.hidden = true;
+      msg.querySelector("a").href = src;
+      box.setAttribute("aria-label", card.getAttribute("data-title") || "소개 영상");
+      if (v.getAttribute("src") !== src) {
+        v.poster = card.getAttribute("data-poster") || "";
+        v.src = src;
+      }
       box.hidden = false;
       document.body.style.overflow = "hidden";
       requestAnimationFrame(function () { box.classList.add("open"); });
@@ -486,10 +493,12 @@
       v.pause();
       box.classList.remove("open"); box.hidden = true;
       document.body.style.overflow = "";
-      card.focus();
+      if (current) current.focus();
     }
-    card.addEventListener("click", open);
-    card.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    Array.prototype.forEach.call(cards, function (card) {
+      card.addEventListener("click", function () { open(card); });
+      card.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(card); } });
+    });
     box.addEventListener("click", function (e) { if (e.target === box || e.target.closest(".vbox-close")) close(); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !box.hidden) close(); });
   })();
