@@ -465,6 +465,35 @@
     renderGallery(c.gallery || []);
     observeReveals();
   }
+  /* ---------- PERFORMANCE 카드 → 공연 소개 영상 ---------- */
+  (function () {
+    var card = $("#pillarPerformance"), box = $("#videoBox");
+    if (!card || !box) return;
+    var v = box.querySelector("video"), msg = box.querySelector(".vbox-msg"), src = card.getAttribute("data-video");
+    msg.querySelector("a").href = src;
+    function showMsg() { msg.hidden = false; }
+    v.addEventListener("error", showMsg);
+    v.addEventListener("loadeddata", function () { if (!v.videoWidth) showMsg(); });
+    function open() {
+      if (!v.getAttribute("src")) v.src = src;
+      box.hidden = false;
+      document.body.style.overflow = "hidden";
+      requestAnimationFrame(function () { box.classList.add("open"); });
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+      box.querySelector(".vbox-close").focus();
+    }
+    function close() {
+      v.pause();
+      box.classList.remove("open"); box.hidden = true;
+      document.body.style.overflow = "";
+      card.focus();
+    }
+    card.addEventListener("click", open);
+    card.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    box.addEventListener("click", function (e) { if (e.target === box || e.target.closest(".vbox-close")) close(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !box.hidden) close(); });
+  })();
+
   var cdSettings = S.defaults.settings;
   startCountdown(cdSettings);
   countUp();
