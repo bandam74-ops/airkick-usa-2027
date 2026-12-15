@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>2027 AIRKICK USA T.K.D DEMO SUMMIT</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #050608; color: #f6f3ec; font-family: "Pretendard", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  .w { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; }
+  .k { font-size: 12px; letter-spacing: .3em; color: #c9a14a; }
+  h1 { margin: 14px 0 10px; font-size: 22px; }
+  p { margin: 0; color: #a9adb8; font-size: 14px; }
+  a { display: inline-block; margin-top: 22px; padding: 12px 22px; border: 1px solid #c9a14a; color: #e9cb7a; text-decoration: none; letter-spacing: .08em; }
+</style>
+<script>
+  (function () {
+    var path = location.pathname;
+    var base = "/airkick-usa-2027/";
+    var i = path.indexOf(base);
+    var root = i >= 0 ? path.slice(0, i + base.length) : "/";
+    var target = root;
+    // 예전 영상 주소로 들어온 경우 새 영상으로 연결
+    if (/airkick-performance\.mp4$/.test(path)) target = root + "assets/video/airkick-performance-h264.mp4";
+    location.replace(target + (target === root ? location.hash : ""));
+  })();
+</script>
+</head>
+<body>
+  <div class="w">
+    <div class="k">AIRKICK USA 2027</div>
+    <h1>페이지를 이동하고 있습니다</h1>
+    <p>잠시 후 자동으로 홈페이지로 이동합니다.</p>
+    <a href="/airkick-usa-2027/">홈페이지로 가기</a>
+  </div>
+</body>
+</html>
